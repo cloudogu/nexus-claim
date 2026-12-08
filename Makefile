@@ -57,13 +57,9 @@ APT_API_BASE_URL=https://apt-api.cloudogu.com/api
 
 
 # tools
-LINT=gometalinter
 LINT_VERSION=v2.15.0
 
 # flags
-LINTFLAGS=--vendor --exclude="vendor" --exclude="_test.go"
-LINTFLAGS+=--disable-all --enable=errcheck --enable=vet --enable=golint
-LINTFLAGS+=--deadline=2m
 LDFLAGS=-ldflags "-extldflags -static -X main.Version=${VERSION} -X main.CommitID=${COMMIT_ID}"
 
 include build/make/variables.mk
