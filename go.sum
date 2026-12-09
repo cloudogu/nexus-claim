@@ -1,5 +1,5 @@
-github.com/cloudogu/nexus-scripting v0.3.2 h1:JEc5ncn98n9c8BVlFPGzRLjzse0sYafceaCZRbE9kUw=
-github.com/cloudogu/nexus-scripting v0.3.2/go.mod h1:2g8YDpCOsqLX+uGgWJjn8vrcOj/PYm74YD4fJAA8CH8=
+github.com/cloudogu/nexus-scripting v0.3.3 h1:+m3hTyzwa8evSRCLgrlzNRAmYUkmMyuab6Qc4mf9VWA=
+github.com/cloudogu/nexus-scripting v0.3.3/go.mod h1:tp6faQsCGoSLbtZmyKXgbTUCMarPhN+P9XvcbdR22Xw=
 github.com/creack/pty v1.1.9/go.mod h1:oKZEueFk5CKHvIhNR5MUki03XCEU+Q6VDXinZuGJ33E=
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=

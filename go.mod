@@ -3,7 +3,7 @@ module github.com/cloudogu/nexus-claim
 go 1.27.4
 
 require (
-	github.com/cloudogu/nexus-scripting v0.3.2
+	github.com/cloudogu/nexus-scripting v0.3.3
 	github.com/hashicorp/hcl v1.0.0
 	github.com/imdario/mergo v0.3.7
 	github.com/kr/pretty v0.3.1
