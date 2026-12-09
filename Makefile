@@ -40,7 +40,7 @@ MAKEFILES_VERSION=11.3.0
 PACKAGES=$(shell go list ./... | grep -v /vendor/)
 
 ARTIFACT_ID=nexus-claim
-VERSION=1.1.4
+VERSION=1.1.5
 GO_ENVIRONMENT=GO111MODULE=on
 COMMIT_ID:=$(shell git rev-parse HEAD)
 
