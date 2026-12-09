@@ -6,6 +6,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.5] - 2026-12-09
+### Changed
+- [#21] Bump Go to v1.27.4
+- [#21] Bump Go dependencies
+
 ## [1.1.4] - 2026-02-17
 ### Changed
 - [#18] Build with go 1.25.7
